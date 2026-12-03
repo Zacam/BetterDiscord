@@ -27,7 +27,7 @@
 }
 
  /* Code Lined Background */
-code:not(.inline, .diff, .codeView__4d95d) {
+code:not(.inline, .diff) {
 	/*background-color: var(--background-base-low) !important;*/
 	background-image: linear-gradient(var(--message-mentioned-background-default) 50%,transparent 50%) !important;
 	background-origin: content-box! important;
@@ -37,7 +37,7 @@ code:not(.inline, .diff, .codeView__4d95d) {
 }
 
 /* Parsed Attachment Files */
-.newMosaicStyle__4d95d .textContainer__4d95d::before {
+.newMosaicStyle_BOOBu- .textContainer_BOOBu-::before {
 	content: "Attachment";
 	background: var(--background-surface-high);
 	border-top-left-radius: 8px;
@@ -67,317 +67,318 @@ code:not(.inline, .diff, .codeView__4d95d) {
 }
 
 /* Markup Label and Colors */
+:not(.codeView_BOOBu-) {
  /*  */
 
  /* A */
-.language-ada::before {
+&.language-ada::before {
 	content: "Ada";
 	background: #02F88C52;
 }
 
-.language-agda::before {
+&.language-agda::before {
 	content: "Agda";
 	background: #31566552;
 }
 
-.language-asciidoc::before {
+&.language-asciidoc::before {
 	content: "AsciiDoc";
 	background: #73A0C552;
 }
 
-.language-asm::before {
+&.language-asm::before {
 	content: "Arm ASM";
 	background: #6E4C1352;
 }
 
-.language-awk::before {
+&.language-awk::before {
 	content: "Awk";
 	background: #C30E9B52;
 }
 
  /* B */
-.language-bash::before {
+&.language-bash::before {
 	content: "Bash";
 	background: #89E05152;
 }
 
-.language-batch::before {
+&.language-batch::before {
 	content: "Batch";
 	background: #C1F12E52;
 }
 
  /* C */
-.language-c::before {
+&.language-c::before {
 	content: "C";
 	background: #17860052;
 }
 
-.language-cpp::before {
+&.language-cpp::before {
 	content: "C++";
 	background: #F34B7D52;
 }
 
-.language-csharp::before {
+&.language-csharp::before {
 	content: "C#";
 	background: #17860052;
 }
 
-.language-caddy::before {
+&.language-caddy::before {
 	content: "Caddy";
 	background: #22B63852;
 }
 
-.language-capnp::before {
+&.language-capnp::before {
 	content: "Cap’n Proto";
 	background: #C4272752;
 }
 
-.language-cedar::before {
+&.language-cedar::before {
 	content: "Cedar";
 	background: #1A4D0A52;
 }
 
-.language-cedarschema::before {
+&.language-cedarschema::before {
 	content: "Cedar Schema";
 	background: #28433452;
 }
 
-.language-clojure::before {
+&.language-clojure::before {
 	content: "Clojure";
 	background: #DB585552;
 }
 
-.language-cmake::before {
+&.language-cmake::before {
 	content: "CMake";
 	background: #DA343452;
 }
 
-.language-commonlisp::before {
+&.language-commonlisp::before {
 	content: "Common Lisp";
 	background: #3FB68B52;
 }
 
-.language-css::before {
+&.language-css::before {
 	content: "Style Sheet";
 	background: #66339952;
 }
 
  /* D */
-.language-d::before {
+&.language-d::before {
 	content: "D";
 	background: #BA595E52;
 }
 
-.language-dart::before {
+&.language-dart::before {
 	content: "Dart";
 	background: #00B4AB52;
 }
 
-.language-devicetree::before {
+&.language-devicetree::before {
 	content: "Device Tree";
 	background: #424242;
 }
 
-.language-diff::before {
+&.language-diff::before {
 	content: "Diff Compare";
 	background: #88dddd52;
 }
 
-.language-dockerfile::before {
+&.language-dockerfile::before {
 	content: "Dockerfile";
 	background: #384D5452;
 }
 
-.language-dot::before {
+&.language-dot::before {
 	content: "Graphviz (DOT)";
 	background: #2596BE52;
 }
 
  /* E */
-.language-elisp::before {
+&.language-elisp::before {
 	content: "Emacs Lisp";
 	background: #C065DB52;
 }
 
-.language-elixir::before {
+&.language-elixir::before {
 	content: "Elixir";
 	background: #6E4A7E52;
 }
 
-.language-elm::before {
+&.language-elm::before {
 	content: "Elm";
 	background: #60B5CC52;
 }
 
-.language-erlang::before {
+&.language-erlang::before {
 	content: "Erlang";
 	background: #B8399852;
 }
 
  /* F */
-.language-fsharp::before {
+&.language-fsharp::before {
 	content: "F#";
 	background: #B845FC52;
 }
 
-.language-fish::before {
+&.language-fish::before {
 	content: "Fish";
 	background: #4AAE4752;
 }
 
  /* G */
-.language-gleam::before {
+&.language-gleam::before {
 	content: "Gleam";
 	background: #FFAFF352;
 }
 
-.language-glsl::before {
+&.language-glsl::before {
 	content: "OpenGL Shading";
 	background: #5686A552;
 }
 
-.language-go::before {
+&.language-go::before {
 	content: "Go";
 	background: #00ADD852;
 }
 
-.language-graphql::before {
+&.language-graphql::before {
 	content: "GraphQL";
 	background: #E1009852;
 }
 
-.language-groovy::before {
+&.language-groovy::before {
 	content: "Groovy";
 	background: #4298B852;
 }
 
  /* H */
-.language-haskell::before {
+&.language-haskell::before {
 	content: "Haskell";
 	background: #5E508652;
 }
 
-.language-hcl::before {
+&.language-hcl::before {
 	content: "HCL";
 	background: #844FBA52;
 }
 
-.language-hlsl::before {
+&.language-hlsl::before {
 	content: "High-Level Shading";
 	background: #AACE6052;
 }
 
-.language-html::before {
+&.language-html::before {
 	content: "HTML";
 	background: #e44b2352;
 }
 
  /* I */
-.language-idris::before {
+&.language-idris::before {
 	content: "Idris";
 	background: #B3000052;
 }
 
-.language-ini::before {
+&.language-ini::before {
 	content: "ini";
 	background: #D1DBE052;
 }
 
  /* J */
-.language-java::before {
+&.language-java::before {
 	content: "Java";
 	background: #B0721952;
 }
 
-.language-javascript::before {
+&.language-javascript::before {
 	content: "Javascript";
 	background: #F1E05A52;
 }
 
-.language-jinja2::before {
+&.language-jinja2::before {
 	content: "Jinja";
 	background: #A52A2252;
 }
 
-.language-jq::before {
+&.language-jq::before {
 	content: "JQ";
 	background: #C7254E52;
 }
 
-.language-json::before {
+&.language-json::before {
 	content: "Json";
 	background: #29292952;
 }
 
-.language-julia::before {
+&.language-julia::before {
 	content: "Julia";
 	background: #A270BA52;
 }
 
  /* K */
-.language-kotlin::before {
+&.language-kotlin::before {
 	content: "Kotlin";
 	background: #A97BFF52;
 }
 
  /* L */
-.language-lean::before {
+&.language-lean::before {
 	content: "Lean";
 	background: #B441E452;
 }
 
-.language-lua::before {
+&.language-lua::before {
 	content: "Lua";
 	background: #00008052;
 }
 
  /* M */
-.language-markdown::before {
+&.language-markdown::before {
 	content: "Markdown";
 	background: #083fA152;
 }
 
-.language-matlab::before {
+&.language-matlab::before {
 	content: "Matlab";
 	background: #E1673752;
 }
 
-.language-meson::before {
+&.language-meson::before {
 	content: "Meson";
 	background: #00780052;
 }
 
  /* N */
-.language-ninja::before {
+&.language-ninja::before {
 	content: "Ninja";
 	background: transparent;
 	text-shadow: 0px 0px 1px #c4c4c452;
 	-webkit-text-fill-color: transparent;
 }
 
-.language-nix::before {
+&.language-nix::before {
 	content: "Nix";
 	background: #7E7EFF;
 }
 
  /* O */
-.language-objc::before {
+&.language-objc::before {
 	content: "Objective-C";
 	background: #438EFF52;
 }
 
-.language-ocaml::before {
+&.language-ocaml::before {
 	content: "OCaml";
 	background: #EF7A0852;
 }
 
  /* P */
-.language-perl::before {
+&.language-perl::before {
 	content: "Perl";
 	background: #0298C352;
 }
 
-.language-php::before {
+&.language-php::before {
 	content: "Php";
 	background: #4F5D9552;
 }
@@ -387,151 +388,151 @@ code:not(.inline, .diff, .codeView__4d95d) {
 	background: #616161;
 }
 
-.language-postscript::before {
+&.language-postscript::before {
 	content: "PostScript";
 	background: #DC3A0C52;
 }
 
-.language-powershell::before {
+&.language-powershell::before {
 	content: "PowerShell";
 	background: #01245652;
 }
 
-.language-prolog::before {
+&.language-prolog::before {
 	content: "Prolog";
 	background: #74283c52;
 }
 
-.language-python::before {
+&.language-python::before {
 	content: "Python";
 	background: #3572A552;
 }
 
  /* Q */
-.language-query::before {
+&.language-query::before {
 	content: "Query";
 	background: #8EA64C52;
 }
 
  /* R */
-.language-r::before {
+&.language-r::before {
 	content: "R";
 	background: #198CE752;
 }
 
-.language-rego::before {
+&.language-rego::before {
 	content: "Rego";
 	background: #7D919952;
 }
 
-.language-rescript::before {
+&.language-rescript::before {
 	content: "ReScript";
 	background: #ED505152;
 }
 
-.language-ron::before {
+&.language-ron::before {
 	content: "RON";
 	background: #A62C0052;
 }
 
-.language-ruby::before {
+&.language-ruby::before {
 	content: "Ruby";
 	background: #70151652;
 }
 
-.language-rust::before {
+&.language-rust::before {
 	content: "Rust";
 	background: #dea58452;
 }
 
  /* S */
-.language-scala::before {
+&.language-scala::before {
 	content: "Scala";
 	background: #C22D4052;
 }
 
-.language-scheme::before {
+&.language-scheme::before {
 	content: "Scheme";
 	background: #1E4AEC52;
 }
 
-.language-scss::before {
+&.language-scss::before {
 	content: "SCSS";
 	background: #C6538C52;
 }
 
-.language-solidity::before {
+&.language-solidity::before {
 	content: "Solidity";
 	background: #AA674652;
 }
 
-.language-sparql::before {
+&.language-sparql::before {
 	content: "SPARQL";
 	background: #0C459752;
 }
 
-.language-sql::before {
+&.language-sql::before {
 	content: "SQL";
 	background: #E38C0052;
 }
 
-.language-ssh-config::before {
+&.language-ssh-config::before {
 	content: "SSH Config";
 	background: #06093452;
 }
 
-.language-starlark::before {
+&.language-starlark::before {
 	content: "Starlark";
 	background: #76D27552;
 }
 
-.language-styx::before {
+&.language-styx::before {
 	content: "Styx";
 	background: #2E7D3252;
 }
 
-.language-svelte::before {
+&.language-svelte::before {
 	content: "Svelte";
 	background: #FF3E0052;
 }
 
-.language-swift::before {
+&.language-swift::before {
 	content: "Swift";
 	background: #F0513852;
 }
 
  /* T */
-.language-textproto::before {
+&.language-textproto::before {
 	content: "Textproto";
 	background: #75CEDE52;
 }
 
-.language-thrift::before {
+&.language-thrift::before {
 	content: "Thrift";
 	background: #D1212752;
 }
 
-.language-tlaplus::before {
+&.language-tlaplus::before {
 	content: "TLA+";
 	background: #4B007952;
 }
 
-.language-toml::before {
+&.language-toml::before {
 	content: "TOML";
 	background: #9C422152;
 }
 
-.language-tsx::before {
+&.language-tsx::before {
 	content: "TSX";
 	background: #3178C652;
 }
 
-.language-typescript::before {
+&.language-typescript::before {
 	content: "TypeScript";
 	background: #3178C652;
 }
 
-.language-typst::before {
+&.language-typst::before {
 	content: "Typst";
 	background: #239DAD52;
 }
@@ -539,60 +540,61 @@ code:not(.inline, .diff, .codeView__4d95d) {
  /* U */
 
  /* V */
-.hljs:is(.language-verilog, .language-v, .language-sv, .language-svh)::before {
+&.hljs:is(.language-verilog, .language-v, .language-sv, .language-svh)::before {
 	content: "Verilog";
 	background: #B2B7F852;
 }
 
-.language-vhdl::before {
+&.language-vhdl::before {
 	content: "VHDL";
 	background: #ADB2CB52;
 }
 
-.language-vim::before {
+&.language-vim::before {
 	content: "Vim Script";
 	background: #199F4B52;
 }
 
-.language-vue::before {
+&.language-vue::before {
 	content: "Vue";
 	background: #41B88352;
 }
 
  /* W */
-.language-wit::before {
+&.language-wit::before {
 	content: "WebAssembly";
 	background: #04133B52;
 }
 
  /* X */
-.hljs:is(.language-x86asm, .language-arm)::before {
+&.hljs:is(.language-x86asm, .language-arm)::before {
 	content: "x86 Assembly";
 	background: #6E4C1352;
 }
-.language-xml::before {
+&.language-xml::before {
 	content: "XML";
 	background: #0060AC52;
 }
 
  /* Y */
-.language-yaml::before {
+&.language-yaml::before {
 	content: "YAML";
 	background: #CB171E52;
 }
 
-.language-yuri::before {
+&.language-yuri::before {
 	content: "Yuri";
 	background: linear-gradient(to right, #D52D0052 0% 20%, #E2968852 20% 40%, #F0F0F052 40% 60%, #D27FA452 60% 80%, #A2026252 80% 100%);
 }
 
  /* Z */
-.language-zig::before {
+&.language-zig::before {
 	content: "Zig";
 	background: #EC915C52;
 }
 
-.language-zsh::before {
+&.language-zsh::before {
 	content: "zsh";
 	background: #89E05152;
+}
 }
