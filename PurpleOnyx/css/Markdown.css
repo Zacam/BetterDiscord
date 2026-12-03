@@ -48,6 +48,11 @@ code:not(.inline, .diff) {
 	justify-content: center;
 }
 
+.newMosaicStyle_BOOBu- .codeView_BOOBu- {
+	margin: 4pb 8px 0px;
+	padding: unset;
+}
+
 /* Markdown */
 .markup_ku1OHH .hljs {
 	padding: 0px 0px 2px 0px;
