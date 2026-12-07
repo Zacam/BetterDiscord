@@ -1,4 +1,4 @@
-/* 2026-11-15 05:20 PT */
+/* 2026-12-05 07:00 PT */
 
 @import url(https://mwittrien.github.io/BetterDiscordAddons/Themes/ServerColumns/ServerColumns.css);
 @import url(https://discordstyles.github.io/RadialStatus/RadialStatus.css);
@@ -21,9 +21,9 @@
 	--rs-medium-spacing: 2px; /* Default: 3px  */
 	--rs-large-spacing: 2px; /* Default: 4px */
 	/* Thickness of status border | MUST end in px */
-	--rs-small-width: 2px;
-	--rs-medium-width: 4px; /* Default: 3px */
-	--rs-large-width: 4px; /* Default: 4px */
+	--rs-small-width: 1.5px;
+	--rs-medium-width: 2px; /* Default: 3px */
+	--rs-large-width: 3px; /* Default: 4px */
 	/* 50% for round - 0% for square */
 	--rs-avatar-shape: 50%;
 	/* Colour */
