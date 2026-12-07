@@ -1,4 +1,4 @@
-/* 2026-11-15 03:20 PT */
+/* 2026-12-06 23:50 PT */
 
 /* Colorized Embeds */
 @import url("https://zacam.github.io/BetterDiscord/PurpleOnyx/css/Embeds.css");
@@ -2547,13 +2547,13 @@ svg.downloadHoverButtonIcon_BwHv05 path {
 }
 
  /* Stream/VM Volume Control */
-.volumeButton_QlL4f- svg.volumeButtonIcon_seLrDE path[d^="M12 3a1 1 0 0 0-1-1h-.06a1 1 0 0 0-.74.32L5.92 7H3a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h2.92l4.28 4.68a1 1 0 0 0 .74.32H11a1 1 0 0 0 1-1V3ZM15.1"],
-.volumeButton_QlL4f- svg.volumeButtonIcon_seLrDE path[d="M15.16 16.51c-.57.28-1.16-.2-1.16-.83v-.14c0-.43.28-.8.63-1.02a3 3 0 0 0 0-5.04c-.35-.23-.63-.6-.63-1.02v-.14c0-.63.59-1.1 1.16-.83a5 5 0 0 1 0 9.02Z"] {
+.volumeButton_QlL4f- svg.controlIcon_K9Xq13 path[d^="M12 3a1 1 0 0 0-1-1h-.06a1 1 0 0 0-.74.32L5.92 7H3a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h2.92l4.28 4.68a1 1 0 0 0 .74.32H11a1 1 0 0 0 1-1V3ZM15.18"],
+.volumeButton_QlL4f- svg.controlIcon_K9Xq13 path[d="M15.16 16.51c-.57.28-1.16-.2-1.16-.83v-.14c0-.43.28-.8.63-1.02a3 3 0 0 0 0-5.04c-.35-.23-.63-.6-.63-1.02v-.14c0-.63.59-1.1 1.16-.83a5 5 0 0 1 0 9.02Z"] {
 	--interactive-icon-default: var(--status-online);
 	fill: var(--status-online);
 }
 
-.volumeButton_QlL4f- svg.volumeButtonIcon_seLrDE path[d^="M12 3a1 1 0 0 0-1-1h-.06a1 1 0 0 0-.74.32L5.92 7H3a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h2.92l4.28 4.68a1 1 0 0 0 .74.32H11a1 1 0 0 0 1-1V3ZM22.7"] {
+.volumeButton_QlL4f- svg.controlIcon_K9Xq13 path[d^="M12 3a1 1 0 0 0-1-1h-.06a1 1 0 0 0-.74.32L5.92 7H3a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h2.92l4.28 4.68a1 1 0 0 0 .74.32H11a1 1 0 0 0 1-1V3ZM22.7"] {
 	--interactive-icon-default: var(--status-danger);
 	fill: var(--status-danger);
 }
@@ -2562,20 +2562,14 @@ svg.downloadHoverButtonIcon_BwHv05 path {
 .headerGradient_dvN-MP::before {
 	top: 0px;
 }
-/*
-.liveQualityIndicator__30845 {
-	--primary-500: var(--oPur-64);
-}*/
 
-.qualityIndicator__be5Bx {
+.streamQualityIndicator__be5Bx {
+	--primary-500: var(--oPur-64);
 	--white: rgb(208,208,208);
+	.badge_nFH31_ {
+		--badge-notification-background: var(--oPur-64);
+	}
 }
-/*
-.live_a7acae {
-	--white: rgb(208,208,208);
-	--red-400: var(--oPur-64);
-	--badge-notification-background: var(--oPur-64);
-}*/
 
 .bottomControls_rTsZa_ {
 	display: inline;
