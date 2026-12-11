@@ -1,9 +1,13 @@
-/* 2026-12-11 06:50 PT */
+/* 2026-12-11 14:50 PT */
 
 /* Colorized Embeds */
 @import url("https://zacam.github.io/BetterDiscord/PurpleOnyx/css/Embeds.css");
 /* GitCord Markdown */
 @import url("https://zacam.github.io/BetterDiscord/PurpleOnyx/css/Markdown.css");
+
+:root {
+	--custom-app-top-bar-height: 32px;
+}
 
 .theme-midnight {
 	--background-base-low: rgb(12,12,14);
@@ -1015,9 +1019,11 @@ nav,
 		height: 40px;
 	}
 }
-.bar_3zSH5d.desktop_3zSH5d .trailing_3zSH5d,
-.container_ybUK7Z.themed_ybUK7Z {
-	max-height: 40px;
+.trailing_3zSH5d {
+	margin-top: -8px;
+}
+.container_ybUK7Z {
+	height: 40px;
 }
 
  /* Min/Max/Close */
@@ -1036,7 +1042,7 @@ nav,
 	.winButtonMinMax_3zSH5d:first-of-type {
 		align-items: end;
 		svg {
-			margin-bottom: 5px;
+			margin-bottom: 1px;
 		}
 	}
 }
