@@ -1015,12 +1015,6 @@ nav,
 		height: 40px;
 	}
 }
-.trailing_3zSH5d {
-	margin-top: -8px;
-}
-.container_ybUK7Z {
-	height: 40px;
-}
 
  /* Min/Max/Close */
 .winButtons_3zSH5d {
@@ -1038,7 +1032,7 @@ nav,
 	.winButtonMinMax_3zSH5d:first-of-type {
 		align-items: end;
 		svg {
-			margin-bottom: 1px;
+			margin-bottom: 5px;
 		}
 	}
 }
