@@ -1,4 +1,4 @@
-/* 2026-12-06 23:50 PT */
+/* 2026-12-11 06:50 PT */
 
 /* Colorized Embeds */
 @import url("https://zacam.github.io/BetterDiscord/PurpleOnyx/css/Embeds.css");
@@ -1014,6 +1014,10 @@ nav,
 	.title_z_gUBg  {
 		height: 40px;
 	}
+}
+.bar_3zSH5d.desktop_3zSH5d .trailing_3zSH5d,
+.container_ybUK7Z.themed_ybUK7Z {
+	max-height: 40px;
 }
 
  /* Min/Max/Close */
