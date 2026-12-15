@@ -1,4 +1,4 @@
-/* 2026-12-11 14:50 PT */
+/* 2026-12-15 04:00 PT */
 
 /* Colorized Embeds */
 @import url("https://zacam.github.io/BetterDiscord/PurpleOnyx/css/Embeds.css");
@@ -1359,9 +1359,8 @@ div[id^="popout"]:has(.container_uTMZTY) {
 		}
 		.body_NOlkhE {
 			gap: 6px;
-			padding: 4px 0px 12px 12px !important;
+			padding: 4px 6px 6px 6px !important;
 			.banner_98tF3N {
-				background-color: var(--background-base-lower);
 				border: 1px dotted var(--border-normal);
 				border-radius: 8px;
 			}
