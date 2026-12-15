@@ -1,4 +1,4 @@
-/* 2026-12-05 07:00 PT */
+/* 2026-12-15 04:00 PT */
 
 @import url(https://mwittrien.github.io/BetterDiscordAddons/Themes/ServerColumns/ServerColumns.css);
 @import url(https://discordstyles.github.io/RadialStatus/RadialStatus.css);
@@ -255,7 +255,7 @@ div[class^="topSection"] {
 		max-width: 183px;
 	}
 	div > div.separator_M3qk4j {
-		width: inherit;
+		width: auto;
 	}
 }
 
