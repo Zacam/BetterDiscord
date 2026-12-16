@@ -1,4 +1,4 @@
-/* 2026-12-15 20:20 PT */
+/* 2026-12-16 03:25 PT */
 
 /* Colorized Embeds */
 @import url("https://zacam.github.io/BetterDiscord/PurpleOnyx/css/Embeds.css");
@@ -2081,10 +2081,29 @@ nav.guilds_pog62O {
 }
 
  /* Channel Topic Header */
-.title_z_gUBg .upperContainer_ybUK7Z .children_ybUK7Z {
+.title_z_gUBg {
+	/* Discoverable Channel Text Label and Follow Button */
+	.dot_GxzgQj /* Preceeding Dot */ {
+		background: var(--oPurple);
+		margin-inline: 2px 6px;
+	}
+	.label_GxzgQj .body-sm\/medium_RAOoio /* "Discoverable" Label */ {
+		--text-muted: gold;
+	}
+	.leadingBar_pVbL3l /* Vertical Separator */ {
+		background: var(--border-active);
+		margin-inline-end: 6px;
+		width: 2px;
+	}
+	/* General Topic Elements */
+	.titleWrapper_ybUK7Z {
+		margin-inline: 0px 4px; /* default: 0px 8px */
+	}
 	.topic_pVbL3l.topic_pVbL3l {
-		flex: 0 1 auto;
-		margin-inline: 4px 0;
+		margin-inline: 2px 0px; /* default: 8px 0px */
+	}
+	.sm_F7qvhY.hasText_F7qvhY /* "Follow" Button */ {
+		display: none;
 	}
 }
 
