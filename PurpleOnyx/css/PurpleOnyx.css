@@ -1,4 +1,4 @@
-/* 2026-12-15 04:00 PT */
+/* 2026-12-15 20:20 PT */
 
 /* Colorized Embeds */
 @import url("https://zacam.github.io/BetterDiscord/PurpleOnyx/css/Embeds.css");
@@ -1737,6 +1737,9 @@ svg path[d^="M18.91 12.98a5.45 5.45 0 0 1 2.18 6.2c-.1.33-.09.68.1.96l.83 "] {
 		margin-bottom: 0px;
 		svg.unreadIcon_t1P8Sn {
 			display: none;
+		}
+		.barText_t1P8Sn {
+			--interactive-text-default: var(--oPur-64)
 		}
 	}
 }
