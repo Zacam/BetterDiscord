@@ -1,4 +1,4 @@
-/* 2026-12-18 02:15 PT */
+/* 2026-12-18 15:30 PT */
 
 @import url(https://mwittrien.github.io/BetterDiscordAddons/Themes/ServerColumns/ServerColumns.css);
 @import url(https://discordstyles.github.io/RadialStatus/RadialStatus.css);
@@ -64,6 +64,10 @@ svg.flowerStar_d3vyhc>path {
 .user-profile-popout .connectionsWrapper_c56430 {
 	padding-left: 4px;
 }
+
+ /* Improve ShowConnections Tooltip visibility */
+.layerContainer_VVADeK { z-index: auto; }
+.tooltip_3_v8qp { z-index: 1; }
 
  /* NewOldProfiles */
 .infoScroller.scrollerBase {
