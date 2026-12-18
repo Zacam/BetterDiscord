@@ -22,10 +22,10 @@
 	--rs-large-spacing: 2px; /* Default: 4px */
 	/* Thickness of status border | MUST end in px */
 	--rs-small-width: 1.5px;
-	--rs-medium-width: 2px; /* Default: 3px */
+	--rs-medium-width: 2.5px; /* Default: 3px */
 	--rs-large-width: 3px; /* Default: 4px */
 	/* 50% for round - 0% for square */
-	--rs-avatar-shape: 50%;
+	--rs-avatar-shape: 200%;
 	/* Colour */
 	--rs-online-color: #45A366; /* Default: #43b581 / Colour for online status */
 	--rs-idle-color: #FFC04E; /* Default #faa61a / Colour for idle status */
