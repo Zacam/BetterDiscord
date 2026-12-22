@@ -71,6 +71,9 @@ svg.flowerStar_d3vyhc>path {
 	&:has(>.layer_C_WHpX) {
 		z-index: 1000; /* But don't disprupt displaying image attachement window display */
 	}
+	&:has(#account-panel) {
+		z-index: 1002; /* And don't disrput SimpleUserMenu Rendering */
+	}
 	.tooltip_3_v8qp {
 		z-index: 1;
 	}
@@ -250,10 +253,6 @@ div[class^="topSection"] {
  /* SimplifiedUserMenu Width Alignment */
 #popout_41061 {
 	bottom: 58px !important;
-}
-
-.layerContainer_VVADeK:has(#account-panel) {
-	z-index: 2;
 }
 
 #account-panel {
