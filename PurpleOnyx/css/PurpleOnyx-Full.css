@@ -1,4 +1,4 @@
-/* 2026-12-22 15:45 PT */
+/* 2026-12-24 15:45 PT */
 
 @import url(https://mwittrien.github.io/BetterDiscordAddons/Themes/ServerColumns/ServerColumns.css);
 @import url(https://discordstyles.github.io/RadialStatus/RadialStatus.css);
@@ -45,6 +45,10 @@
   /* ManaPageSwitcher Overrides */
 .paginationDock_QHVbp3 {
 	margin-bottom: unset;
+}
+
+header.searchHeader_DAJqRF {
+	z-index: auto;
 }
 
 header.searchHeader_DAJqRF,
