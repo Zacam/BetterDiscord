@@ -1,4 +1,4 @@
-/* 2026-12-25 09:00 PT */
+/* 2026-12-25 09:45 PT */
 
 .container_YUQhib .compactEmbed_LlTAVD {
 	border-radius: unset;
@@ -34,7 +34,6 @@
 		right: 3px;
 		bottom: 3px;
 		left: 0px;
-		margin-left: -4px;
 		background: rgba(18, 18, 18, 0.95) !important;
 	}
 	.gridContainer_XyW1ZT {
@@ -132,7 +131,7 @@
 	}
 	.container_rc97-L.withAccentColor_rc97-L {
 		border-image: linear-gradient(90deg, #292E37 0%, #00ADEF 100%) 1;
-		border-width: 4px;
+		border-width: 3px;
 		&::before { display: none; }
 	}
 }
