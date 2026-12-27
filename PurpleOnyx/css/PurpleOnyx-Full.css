@@ -1,4 +1,4 @@
-/* 2026-12-25 08:45 PT */
+/* 2026-12-27 09:15 PT */
 
 @import url(https://mwittrien.github.io/BetterDiscordAddons/Themes/ServerColumns/ServerColumns.css);
 @import url(https://discordstyles.github.io/RadialStatus/RadialStatus.css);
@@ -75,8 +75,8 @@ svg.flowerStar_d3vyhc>path {
 	&:has(>.layer_C_WHpX) {
 		z-index: 1000; /* But don't disprupt displaying image attachement window display */
 	}
-	&:has(#account-panel) {
-		z-index: 1002; /* And don't disrput SimpleUserMenu Rendering */
+	&:has(#account-panel, .user-profile-popout) {
+		z-index: 1002; /* And don't disrput User Menu Rendering */
 	}
 	&:has(#guild-header-popout) {
 		z-index: 1002; /* or disrput Server Menu Rendering */
