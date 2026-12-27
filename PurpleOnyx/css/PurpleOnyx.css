@@ -1,4 +1,4 @@
-/* 2026-12-26 22:05 PT */
+/* 2026-12-27 10:00 PT */
 
 /* Colorized Embeds */
 @import url("https://zacam.github.io/BetterDiscord/PurpleOnyx/css/Embeds.css");
@@ -1374,6 +1374,12 @@ div[id^="popout"]:has(.container_uTMZTY) {
 			.overlay_P1YEjQ.menuOverlay_nitlyF:nth-of-type(1) {
 				li.menuItem_nitlyF:nth-of-type(1) {
 					display: none;
+				}
+			}
+			.editProfileButton_nitlyF {
+				margin-right: 8px;
+				button {
+					width: auto !important;
 				}
 			}
 		}
