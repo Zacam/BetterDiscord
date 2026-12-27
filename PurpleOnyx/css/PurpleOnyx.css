@@ -1,4 +1,4 @@
-/* 2026-12-16 21:30 PT */
+/* 2026-12-26 22:05 PT */
 
 /* Colorized Embeds */
 @import url("https://zacam.github.io/BetterDiscord/PurpleOnyx/css/Embeds.css");
@@ -170,6 +170,11 @@
 }/*</Better Discord overrides>*/
 
 /*General Discord                                                                                              */
+.keyboard-mode .focusStroke_hqZPsU {
+	stroke: var(--oPurple);
+	stroke-width: 3px;
+}
+
  /* Scrollbars */
 .scrollbarGutterStable_tqapBM {
 	overflow: hidden auto !important;
@@ -1560,9 +1565,21 @@ span:has(.pronouns_C2XpHA) {
 	background-color: var(--oPur-84);
 }
 
+ /* Favorites */
 nav.wrapper_5dqHTG.guilds_pog62O {
 	border-right: 1px groove var(--border-active) !important;
 	border-radius: 12px !important;
+}
+
+svg:has([data-list-item-id="guildsnav___favorites"]) {
+	border: 1px solid var(--oPur-64);
+	border-radius: 8px;
+	.childWrapperNoHoverBg_JJ-hgR {
+		background-color: var(--background-base-lower);
+	}
+}
+.favoriteIcon_850pDF {
+	color: var(--oPurple);
 }/*</Servers Panel>*/
 
 /* Server Channels List                                                                                         */
@@ -2109,6 +2126,17 @@ nav.guilds_pog62O {
 	.followButton_z_gUBg /* "Follow" Button */ {
 		display: none;
 	}
+}
+
+ /* Discoverable Notice Bar */
+main.chatContent_z_gUBg .bar_8PBDGr {
+	border-color: var(--oPur-84);
+	background-color: var(--oPur-21);
+	&::before {
+		background-color: var(--oPur-21);
+	}
+	--background-feedback-mod-info: var(--oPur-21);
+	--inlinenotice-border-info: var(--oPur-84);
 }
 
  /* Handler Gap Resizing*/
