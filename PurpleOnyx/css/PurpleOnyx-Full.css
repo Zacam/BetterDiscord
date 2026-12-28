@@ -1,4 +1,4 @@
-/* 2026-12-27 10:00 PT */
+/* 2026-12-27 22:40 PT */
 
 @import url(https://mwittrien.github.io/BetterDiscordAddons/Themes/ServerColumns/ServerColumns.css);
 @import url(https://discordstyles.github.io/RadialStatus/RadialStatus.css);
@@ -71,18 +71,18 @@ svg.flowerStar_d3vyhc>path {
 
  /* Improve ShowConnections Tooltip visibility */
 .layerContainer_VVADeK {
-	z-index: auto;
+	z-index: unset;
 	&:has(>.layer_C_WHpX) {
-		z-index: 1000; /* But don't disprupt displaying image attachement window display */
+		z-index: 900; /* But don't disprupt displaying image attachement window display */
 	}
-	&:has(#account-panel, .user-profile-popout) {
-		z-index: 1002; /* And don't disrput User Menu Rendering */
+	&:has(#account-panel, .user-profile-popout, #emoji-picker-tab-panel) {
+		z-index: 101; /* And don't disrput User/Emoji Menu Rendering */
 	}
 	&:has(#guild-header-popout) {
-		z-index: 1002; /* or disrput Server Menu Rendering */
+		z-index: 101; /* or disrput Server Menu Rendering */
 	}
 	.tooltip_3_v8qp {
-		z-index: 1003;
+		z-index: 200;
 	}
 }
 
